@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>사과 게임</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🍎 사과 게임</h1>
+            <div class="header-controls">
+                <div class="score-board">
+                    <span class="score-label">점수:</span>
+                    <span class="score-value" id="score">0</span>
+                </div>
+                <button class="end-game-button" id="endGameButton">게임 종료</button>
+            </div>
+        </div>
+        
+        <div class="game-area">
+            <div class="apples-container" id="applesContainer"></div>
+        </div>
+        
+        <div class="message" id="message"></div>
+        
+        <!-- 게임 종료 모달 -->
+        <div class="game-over-modal" id="gameOverModal">
+            <div class="modal-content">
+                <h2>게임 종료!</h2>
+                <div class="final-score">
+                    <p>최종 점수:</p>
+                    <p class="score-display" id="finalScore">0</p>
+                </div>
+                <button class="restart-button" id="restartButton">다시하기</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
